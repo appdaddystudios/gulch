@@ -3,6 +3,8 @@
 Shows the art events coming up in Atlanta as a stack of cards: swipe right to save one, left to skip it, tap to read more.
 It is for anyone looking for a show to see, with no account needed. It also has a calendar, a map of venues and a newsletter reader.
 
+<img src="docs/images/home-swipe.jpg" width="300" alt="The Home screen on an iPhone: the top event card is being swiped to the right and shows a green Favorite label. Below the cards is a row of trending events, and tabs for Home, Calendar, Map, Favorites and Newsletter.">
+
 ## Status
 
 **Live.** [On the App Store](https://apps.apple.com/us/app/gulch-atlanta-art-events/id6785846203) (free, iPhone, iOS 16.4 or later) and [on Google Play](https://play.google.com/store/apps/details?id=com.gulch.mobile). It reached the App Store on 19 September 2026; version 1.0.2 came out on 20 October 2026.
