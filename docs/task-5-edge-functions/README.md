@@ -40,7 +40,7 @@ The schedule posts every 6 hours on the hour. The image drain workflow (`.github
 Register Webflow webhooks on the Gulch site, all pointing at the same URL:
 
 - Site ID: `684345d2fa9a950b8116b072`
-- URL: `https://basetbhtpifqbsqmgedv.supabase.co/functions/v1/webflow-webhook?secret=akBzbWluZUBmMG50ZXo0ZXYzciE`
+- URL: `https://basetbhtpifqbsqmgedv.supabase.co/functions/v1/webflow-webhook?secret=<GULCH_WEBHOOK_SECRET>`. The real value is kept in the Supabase Edge Function secrets, under that name; never write it in this repository.
 - Trigger types:
   - `collection_item_created` — new item (already registered 2026-06-30)
   - `collection_item_published` — any published edit; also items published after a draft period
